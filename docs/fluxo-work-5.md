@@ -1,6 +1,6 @@
 # Fluxo de desenvolvimento do Work 5
 
-O quadro abaixo conserva as prioridades e os critérios definidos no início do Work 5. Os incrementos 5A–5E foram concluídos. A versão 1.1 recebeu o aceite do proprietário, a autorização para publicação do notebook de reprodução e o aceite acadêmico com ressalvas do organizador. A [validação final](work5/validacao.md) identifica os 12 painéis entregues, as contraprovas e as verificações ainda pendentes.
+O quadro abaixo conserva as prioridades e os critérios definidos no início do Work 5. Os incrementos 5A–5E foram concluídos. A versão 1.1 recebeu o aceite do proprietário, a autorização para publicação do notebook de reprodução e o aceite acadêmico com ressalvas do organizador. A [validação final](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/blob/ced357873b7dd72c57e8c77fe8984337417c31d5/docs/work5/validacao.md) identifica os 12 painéis entregues, as contraprovas e as verificações ainda pendentes.
 
 | Prioridade | Pergunta de revisão | Evidência esperada |
 | --- | --- | --- |

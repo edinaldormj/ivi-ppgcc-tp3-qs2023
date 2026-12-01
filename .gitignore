@@ -1,0 +1,14 @@
+# Insumos e saídas locais da reportagem
+/inputs/
+/resultados_work4/
+/evidence/
+*.csv
+*.zip
+*.bundle
+*.html
+# Estado local do kernel e do ambiente
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
