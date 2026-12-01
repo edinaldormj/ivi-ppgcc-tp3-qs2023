@@ -4,7 +4,7 @@
 
 **Edinaldo Ribeiro Maia Junior** · Trabalho Prático 3 de Introdução à Visualização da Informação · Programa de Pós-Graduação em Ciência da Computação, Universidade Federal do Pará (PPGCC/UFPA).
 
-**[Abrir o notebook público da versão 1.1](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/blob/4d2cd26fdecdfe3539d94a886e2d490e4964e973/notebooks/reportagem.ipynb)** · [Reproduzir os 12 painéis](docs/guia/Reproducao.md) · [Consultar a documentação](docs/guia/Home.md)
+**[Abrir o notebook público da versão 1.1](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/blob/4d2cd26fdecdfe3539d94a886e2d490e4964e973/notebooks/reportagem.ipynb)** · [Reproduzir os 12 painéis](docs/guia/Reproducao.md) · [Abrir a Wiki](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki) · [Guia no repositório](docs/guia/Home.md)
 
 ## O que investigar
 
