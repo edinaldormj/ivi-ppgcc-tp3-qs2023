@@ -1,6 +1,6 @@
 # Fluxo de desenvolvimento do Work 5
 
-O Work 5 avalia a candidata da reportagem em sessão hospedada do Colab, refina a apresentação e prepara a decisão de entrega. Cada alteração parte de uma pendência com critério de aceite observável.
+O quadro abaixo conserva as prioridades e os critérios definidos no início do Work 5. Os incrementos 5A–5E foram concluídos. A versão 1.1 recebeu o aceite do proprietário, a autorização para publicação do notebook de reprodução e o aceite acadêmico com ressalvas do organizador. A [validação final](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/blob/ced357873b7dd72c57e8c77fe8984337417c31d5/docs/work5/validacao.md) identifica os 12 painéis entregues, as contraprovas e as verificações ainda pendentes.
 
 | Prioridade | Pergunta de revisão | Evidência esperada |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ O Work 5 avalia a candidata da reportagem em sessão hospedada do Colab, refina 
 | P1 · Acessibilidade | A navegação funciona com teclado e em tela de 375 px? | Registro de foco, legibilidade, recortes de texto e dispositivos efetivamente testados. |
 | P1 · Fontes e auditoria | Cada indicador identifica a fonte e o ano? A auditoria histórica pode ser executada separadamente da leitura? | Referências individualizadas e evidências de regressão. |
 
-## Da pendência ao aceite
+## Procedimento previsto para os incrementos
 
 1. Descrever a pergunta, a prioridade, o critério de aceite e a evidência esperada. Ao abrir uma issue pública, usar apenas informações autorizadas para divulgação.
 2. Para alterações na documentação pública, partir da versão atual de `main` e abrir uma branch `work5/<tema>`. Manter cada commit associado a uma mudança que possa ser revisada separadamente.
